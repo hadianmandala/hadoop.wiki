@@ -1,1 +1,1 @@
-Welcome to the hadoop wiki!
+Welcome to the hadoop tutorial!
