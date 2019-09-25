@@ -5,7 +5,7 @@ You now can test your hadoop map reduce, try it with Word Count. <br>
 Create your directory first in hdfs and input your text example to do word counts<br>
 * First make directory in your hadoop <br>
 `hdfs dfs -mkdir -p /wordcount/input`<br>
-* Input [file01_wordcount]([file01_wordcount.txt](https://github.com/hadianmandala/hadoop/files/3651237/file01_wordcount.txt)) your file into /wordcount folder<br>
+* Input [file01_wordcount.txt](https://github.com/hadianmandala/hadoop/files/3651237/file01_wordcount.txt) your file into /wordcount folder<br>
 `hdfs dfs -put [file path location] /[folder hdfs path target]`<br>
 or<br>
 `hdfs dfs -copyFromLocal [file path location] /[folder hdfs path target]`<br>
